@@ -698,7 +698,7 @@ Príklad: Navrhovateľka, ktorej návrh na prejednanie urážky na cti nebol ús
 
 > Rozhodnutie o priestupku nemožno doručiť verejnou vyhláškou.
 
-Ustanovenie § 80 vylučuje doručenie rozhodnutia o priestupku verejnou vyhláškou. Ide o odchýlku od správneho poriadku (§ 51), ktorý doručovanie verejnou vyhláškou v určitých prípadoch pripúšťa.
+Ustanovenie § 80 vylučuje doručenie rozhodnutia o priestupku verejnou vyhláškou. Ide o odchýlku od správneho poriadku, ktorý sa na konanie o priestupkoch použije subsidiárne (§ 51) a doručovanie verejnou vyhláškou v určitých prípadoch pripúšťa.
 
 Dôvodom je ochrana práv obvineného: rozhodnutie o priestupku je individuálnym sankčným aktom, ktorý zasahuje do práv konkrétnej osoby a jeho doručenie je podmienkou začatia plynutia odvolacej lehoty a právoplatnosti. Verejná vyhláška by neposkytovala dostatočnú záruku, že sa obvinený o rozhodnutí skutočne dozvie, a zároveň by zverejňovala údaje o jeho delikte.
 
