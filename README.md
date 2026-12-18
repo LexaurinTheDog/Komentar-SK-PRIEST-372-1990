@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 372/1990 Zb. o priestupkoch
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 Odborný komentár k slovenskému zákonu Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch — základnému predpisu správneho trestania fyzických osôb. Zákon vymedzuje pojem priestupku a podmienky zodpovednosti za priestupok, sústavu sankcií a ochranných opatrení, skutkové podstaty najvýznamnejších priestupkov (proti poriadku v správe, bezpečnosti cestnej premávky, verejnému poriadku, občianskemu spolunažívaniu a majetku, extrémizmu) a konanie o priestupkoch vrátane objasňovania, blokového a rozkazného konania a výkonu sankcií.
 
 Komentár obsahuje **91 jednotiek** (§ 1 – § 98 vrátane písmenných paragrafov a prílohy; zrušené paragrafy sa v konsolidovanom znení neuvádzajú) rozdelených do **4 kapitol**. Pri každej jednotke je uvedené doslovné znenie a vecný výklad.
@@ -20,7 +22,7 @@ Pozri [INDEX.md](INDEX.md) — prehľad kapitol podľa systematiky zákona. Syst
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (konsolidované znenie, overené kontrolným súčtom SHA-256) a citované bez skracovania. Výklad vychádza výlučne zo samotného textu zákona, jeho vnútorných súvislostí a poznámok pod čiarou; pri jeho tvorbe neboli použité komerčné právne databázy. **Judikatúra nie je súčasťou tejto verzie** komentára; iné predpisy sú spomínané len v rozsahu, v akom ich uvádza samotný zákon alebo jeho poznámky pod čiarou.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (konsolidované znenie, overené kontrolným súčtom SHA-256) a citované bez skracovania. Výklad vychádza výlučne zo samotného textu zákona, jeho vnútorných súvislostí a poznámok pod čiarou; pri jeho tvorbe neboli použité komerčné právne databázy. Iné predpisy sú spomínané len v rozsahu, v akom ich uvádza samotný zákon alebo jeho poznámky pod čiarou.
 
 ## Licencia a výhrada
 
