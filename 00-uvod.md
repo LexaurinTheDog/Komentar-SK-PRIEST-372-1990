@@ -1,5 +1,7 @@
 # Úvod — Komentár k zákonu č. 372/1990 Zb. o priestupkoch
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 ## Charakteristika zákona
 
 Zákon Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch je všeobecným predpisom slovenského správneho trestania fyzických osôb. Bol prijatý 28. augusta 1990 a nadobudol účinnosť 1. októbra 1990 (§ 98). Nahradil roztrieštenú úpravu z predchádzajúceho obdobia, ktorú výslovne zrušil v § 97, a zjednotil hmotnoprávnu aj procesnú úpravu priestupkov do jedného kódexu. Odvtedy bol mnohokrát novelizovaný; Slov-Lex k dátumu spracovania eviduje 82 časových verzií.
@@ -38,7 +40,7 @@ Pri každej jednotke je najprv uvedené doslovné znenie a potom výklad: účel
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; text zákona sa nemenil. Výklad vychádza z textu zákona, jeho systematiky a poznámok pod čiarou. Pri tvorbe neboli použité komerčné právne databázy. **Judikatúra nie je súčasťou tejto verzie komentára.** Iné právne predpisy sa spomínajú len v rozsahu, v akom ich uvádza samotný zákon alebo jeho poznámky pod čiarou.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; text zákona sa nemenil. Výklad vychádza z textu zákona, jeho systematiky a poznámok pod čiarou. Pri tvorbe neboli použité komerčné právne databázy. Iné právne predpisy sa spomínajú len v rozsahu, v akom ich uvádza samotný zákon alebo jeho poznámky pod čiarou.
 
 ## Licencia a výhrada
 

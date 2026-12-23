@@ -148,6 +148,11 @@ Príklad: Dvaja susedia sa navzájom urazia a jeden druhému sa vyhráža; okres
 >
 > ak uvedené priestupky nezistil alebo ich neobjasňuje orgán uvedený v odseku 2 alebo odseku 3 písm. b) až e).
 
+**Judikatúra (z miestnych zdrojov) — § 58**
+
+- <a name="jud-sk-173930"></a>*NS SR* [1Sžd/34/2012](https://www.nsud.sk/data/att/736/629989.99714c.pdf#page=10) — 2013-12-10, PDF, s. 10 · [karta rozhodnutia](judikatura/NS-SR-1Sžd-34-2012.md) · Historická citácia. [Znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/1990/372/20131130.html#paragraf-58) sa líši od znenia v komentári.
+  > „Najvyšší súd s poukazom na ustanovenia § 58 zák. č. 372/1990 Zb. zdôrazňuje, že účelom objasňovania priestupku je obstaranie podkladov v dostatočnom rozsahu, aby okrem iného pri rozhodovaní priestupkový orgán vychádzal zo spoľahlivo zisteného stavu.“
+
 *Poznámka pod čiarou:* [8aa] Napríklad § 37d ods. 1 zákona č. 124/1992 Zb. v znení neskorších predpisov, § 10 zákona č. 281/1997 Z. z. o vojenských obvodoch a zákon, ktorým sa mení zákon Národnej rady Slovenskej republiky č. 222/1996 Z. z. o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov v znení zákona č. 96/2012 Z. z., § 53a ods. 6 písm. b) zákona č. 143/1998 Z. z. o civilnom letectve (letecký zákon) a o zmene a doplnení niektorých zákonov v znení zákona č. 161/2024 Z. z., § 17b zákona č. 321/2002 Z. z. o ozbrojených silách Slovenskej republiky v znení neskorších predpisov, § 42 ods. 2 zákona č. 500/2022 Z. z. o Vojenskom spravodajstve, § 77 ods. 2 zákona č. 150/2025 Z. z.
 
 *Poznámka pod čiarou:* [8a] § 8 zákona č. 298/1999 Z. z. o správe štátnych hraníc v znení zákona č. 445/2008 Z. z.
