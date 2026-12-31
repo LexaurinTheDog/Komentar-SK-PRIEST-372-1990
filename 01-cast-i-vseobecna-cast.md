@@ -40,6 +40,14 @@ Príklad: Osoba, ktorá v snahe zabrániť šíreniu požiaru vylomí cudzie dve
 
 #### Zavinenie
 
+**Poškodenie kábla a znaky priestupku.** Ani po postúpení veci z trestného konania nestačilo zistiť, že žalobca pri výkope pretrhol kábel. Najvyšší súd vyžadoval preukázanie všetkých štyroch znakov skutkovej podstaty. Za nedostatočne preukázanú považoval subjektívnu stránku, konkrétne zavinenie žalobcu.
+
+*NS SR, rozsudok zo dňa 29. 2. 2016, [5Sžo/67/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=161942), ECLI:SK:NSSR:2016:1011201354.1.*
+
+**Subsidiarita priestupku pri súbehu konaní.** Najvyšší súd v bode 25 vyvodil z negatívneho vymedzenia priestupku prednosť trestného konania. V posudzovanej veci porovnal podklady oboch konaní a zistil, že trestné stíhanie zahŕňalo aj udalosť riešenú ako priestupok proti občianskemu spolunažívaniu.
+
+*NS SR, rozsudok zo dňa 28. 3. 2018, [5Sžo/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=138716), ECLI:SK:NSSR:2018:9013010007.1.*
+
 ### § 3
 
 **Znenie predpisu:**
@@ -53,6 +61,10 @@ Ustanovenie § 3 zakotvuje zásadu zodpovednosti za zavinenie a súčasne určuj
 Forma zavinenia ovplyvňuje aj ukladanie sankcie, pretože podľa § 12 ods. 1 sa pri určení druhu a výmery sankcie prihliada na mieru zavinenia. Úmyselné konanie bude spravidla odôvodňovať prísnejší postih ako konanie z nedbanlivosti, aj keď ide o tú istú skutkovú podstatu.
 
 Príklad: Ak niekto z nedbanlivosti poškodí cudziu vec, nenaplní skutkovú podstatu priestupku proti majetku podľa § 50 ods. 1, ktorá vyžaduje úmyselné spôsobenie škody; prípadný nárok poškodeného však môže byť uplatnený inou cestou.
+
+**Dôkaz o nedbanlivosti.** Pri poškodení telekomunikačného kábla podľa súdu postačovalo nedbanlivostné zavinenie. Správny orgán však vychádzal len zo všeobecnej povinnosti nepoškodzovať vedenia a nerušiť prevádzku sietí. Táto povinnosť sama nepreukazovala zavinenie konkrétnej osoby.
+
+*NS SR, rozsudok zo dňa 29. 2. 2016, [5Sžo/67/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=161942), ECLI:SK:NSSR:2016:1011201354.1.*
 
 ### § 4
 
@@ -81,6 +93,10 @@ Odsek 2 písm. a) vymedzuje priamy úmysel (páchateľ porušenie alebo ohrozeni
 Odsek 3 ustanovuje, že konaním je aj opomenutie, ale len takého konania, na ktoré bol páchateľ povinný vzhľadom na okolnosti a svoje osobné pomery. Povinnosť konať musí mať určitý právny základ; opomenutie bez takejto povinnosti nemôže zakladať zodpovednosť. Uplatní sa to napríklad pri zatajení údaja, ktorý je osoba povinná uviesť štátnemu orgánu alebo obci (§ 21 ods. 1 písm. b)).
 
 Príklad: Vodič, ktorý vie o opotrebovaných brzdách, no spolieha sa, že „ešte vydržia“, koná z vedomej nedbanlivosti; ak by však vedome riskoval kolíziu a bolo by mu ľahostajné, či k nej dôjde, išlo by o nepriamy úmysel.
+
+**Význam upozornenia obce.** Obec súhlasila s výkopom pre kanalizačnú prípojku a všeobecne upozornila na možné podzemné vedenia. Súd prihliadol aj na to, že si nevyžiadala situačný nákres a súhlasy dotknutých subjektov. Pre posúdenie nedbanlivosti bolo potrebné preveriť aj námietky žalobcu proti spôsobu uloženia kábla.
+
+*NS SR, rozsudok zo dňa 29. 2. 2016, [5Sžo/67/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=161942), ECLI:SK:NSSR:2016:1011201354.1.*
 
 ### § 5 — Vek a nepríčetnosť
 
@@ -275,6 +291,10 @@ Zohľadnenie disciplinárneho postihu za ten istý skutok zmierňuje dôsledky s
 Odsek 2 upravuje absorpčnú zásadu pri súbehu viacerých priestupkov toho istého páchateľa prejednávaných v jednom konaní (porov. spoločné konanie podľa § 57). Sankcia sa uloží jedna, podľa ustanovenia vzťahujúceho sa na najprísnejšie postihnuteľný priestupok. Ostatné priestupky sa zohľadnia v rámci výmery ako priťažujúca okolnosť. Zákaz činnosti možno uložiť, ak ho možno uložiť aspoň za jeden zo súbežných priestupkov.
 
 Príklad: Ak páchateľ v jednom večeri poruší nočný kľud (§ 47 ods. 1 písm. b)) a urazí suseda (§ 49 ods. 1 písm. a)), okresný úrad ako orgán príslušný na oba priestupky ich prejedná v spoločnom konaní (§ 57 ods. 1) a uloží jednu pokutu v rozpätí určenom pre prísnejšie postihnuteľný priestupok podľa § 47 ods. 2, teda do 300 eur.
+
+**Primerané použitie pri správnych deliktoch (§ 12 ods. 2).** Najvyšší súd v prípade dvoch zbiehajúcich sa správnych deliktov zamestnávateľa vysvetlil, ako zohľadniť prvú pokutu, ak orgán inšpekcie práce rozhoduje o každom skutku samostatne. Pri druhom rozhodnutí mal odôvodniť výšku spoločnej úhrnnej sankcie za oba skutky a odpočítať už uloženú pokutu 10 000 eur. Okolnosť, že sa skutky neprejednali spoločne, podľa súdu nevylučovala použitie absorpčnej zásady.
+
+*NS SR, rozsudok zo dňa 19. 11. 2019, [1Asan/30/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=128629), ECLI:SK:NSSR:2019:8016200820.3.*
 
 ### § 13
 

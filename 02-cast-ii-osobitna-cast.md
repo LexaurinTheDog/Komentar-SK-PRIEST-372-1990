@@ -554,6 +554,10 @@ Priestupky podľa písmen k) až m) prejednávajú orgány Policajného zboru (�
 
 Príklad: Osoba, ktorá po polnoci na sídlisku hlučne púšťa hudbu z auta, poruší nočný kľud podľa písmena b).
 
+**Poškodenie verejnoprospešného zariadenia podľa vtedajšieho odseku 1 písm. g).** Výsluch žalobcu a zástupcu telekomunikačnej spoločnosti nepostačoval. Zástupca nevedel potvrdiť správnu hĺbku uloženia kábla ani súlad s technickou normou. Správny orgán navyše nevysvetlil, ako posúdil námietky proti uloženiu kábla. Najvyšší súd jeho rozhodnutie zrušil a vec mu vrátil na ďalšie konanie.
+
+*NS SR, rozsudok zo dňa 29. 2. 2016, [5Sžo/67/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=161942), ECLI:SK:NSSR:2016:1011201354.1.*
+
 ### § 47a — Priestupky extrémizmu
 
 **Znenie predpisu:**
@@ -637,6 +641,18 @@ Odsek 2 stanovuje sadzby od 100 eur (písm. a)) až po 1 500 eur (písm. d)).
 Na priestupky podľa § 49 nadväzuje viacero procesných osobitostí: návrhové prejednávanie (§ 68), zmierovanie (§ 78), možnosť obmedzujúceho opatrenia (§ 17) a probačného programu pre mladistvých (§ 19 ods. 6). Ak sú spáchané z nenávistnej pohnútky, ide o priestupok extrémizmu (§ 47a ods. 1 písm. c)).
 
 Príklad: Sused, ktorý opakovane schválne zablokuje vjazd do susedovej garáže a vyhráža sa mu bitkou, sa môže dopustiť priestupku podľa písmena c).
+
+**Intenzita konania a smerovanie úmyslu.** Najvyšší súd vyžadoval, aby ďalšie formy hrubého správania boli dôsledkami porovnateľné s príkladmi uvedenými v zákone. Bežné porušenie pravidiel zdvorilosti túto intenzitu nedosahuje. Úmysel musí smerovať aj k narušeniu občianskeho spolunažívania. Pri drobnom ublížení na zdraví súd zdôraznil význam spôsobeného následku. **Poznámka k číslovaniu.** Rozsudok označuje skutkovú podstatu ako ods. 1 písm. d). V komentovanom znení sa opis úmyselného narušenia občianskeho spolunažívania nachádza pod písm. c).
+
+*NS SR, rozsudok zo dňa 25. 10. 2017, [10Sžo/77/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=72491), ECLI:SK:NSSR:2017:5016200108.1.*
+
+**Právna kvalifikácia a totožnosť udalosti.** Žalobca spájal priestupky podľa odseku 1 písm. a) a d) s ohováraním a ublížením na zdraví. Najvyšší súd v bode 27 vysvetlil, prečo táto argumentácia nevylučovala totožnosť skutku pri obvinení z nebezpečného vyhrážania. V oboch konaniach išlo o toho istého človeka a rovnakú udalosť z 19. novembra 2008.
+
+*NS SR, rozsudok zo dňa 28. 3. 2018, [5Sžo/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=138716), ECLI:SK:NSSR:2018:9013010007.1.*
+
+**Postúpenie susedského konfliktu.** Krajský súd pri preskúmaní postúpenia veci označil vyhrážku sprevádzanú pohybom násady hrablí za konanie zodpovedajúce priestupku proti občianskemu spolunažívaniu. V odôvodnení odkázal na § 49 ods. 1 písm. d). V znení uvedenom v tomto komentári je vyhrážanie ujmou na zdraví uvedené pod písm. c). Krajský súd rozhodol o sťažnosti prokurátora proti postúpeniu veci, o zodpovednosti za priestupok mal konať správny orgán.
+
+*Krajský súd Košice, uznesenie zo dňa 22. 2. 2018, [6To/68/2017](https://obcan.justice.sk/content/public/item/95b68ece-f7e6-4981-a3a1-d3f245526972), ECLI:SK:KSKE:2018:7515010763.2.*
 
 ### § 50 — Priestupky proti majetku
 
