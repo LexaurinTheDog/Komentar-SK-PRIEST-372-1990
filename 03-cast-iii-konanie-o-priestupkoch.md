@@ -375,6 +375,10 @@ Príklad: Ak susedka podá návrh na prejednanie urážky na cti štyri mesiace 
 
 #### Začatie konania
 
+**Odloženie veci a postup po začatí konania.** V bode 20 súd citoval odsek 2 písm. b) o odložení veci pri prebiehajúcom trestnom stíhaní. V posudzovanom prípade sa už priestupkové konanie začalo. Podľa bodu 26 ministerstvo vec postúpilo polícii a konanie zastavilo podľa § 76 ods. 1 písm. l).
+
+*NS SR, rozsudok zo dňa 28. 3. 2018, [5Sžo/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=138716), ECLI:SK:NSSR:2018:9013010007.1.*
+
 ### § 67
 
 **Znenie predpisu:**
@@ -482,6 +486,10 @@ Písmeno c) sa uplatní, ak ide o iný správny delikt než priestupok; vec sa p
 Ak k postúpeniu dôjde po začatí konania, správny orgán konanie zastaví (§ 76 ods. 1 písm. l)); ak pred jeho začatím, konanie sa nezačne. Analogický postup pri objasňovaní upravuje § 60 ods. 5 písm. d).
 
 Príklad: Ak sa pri prejednávaní krádeže zistí, že hodnota odcudzených vecí je vyššia, ako sa pôvodne predpokladalo, a dosahuje hranicu trestného činu, okresný úrad vec postúpi orgánu činnému v trestnom konaní a konanie zastaví.
+
+**Postúpenie veci po vyhovení protestu prokurátora.** Podľa bodu 26 ministerstvo po zrušení skoršieho rozhodnutia postúpilo vec 1. marca 2013 okresnému riaditeľstvu Policajného zboru podľa písm. a). Keďže vec postúpilo až po začatí priestupkového konania, zároveň rozhodlo o jeho zastavení.
+
+*NS SR, rozsudok zo dňa 28. 3. 2018, [5Sžo/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=138716), ECLI:SK:NSSR:2018:9013010007.1.*
 
 ### § 72 — Účastníci konania
 
@@ -635,6 +643,10 @@ Odsek 2 obmedzuje prípustnosť odvolania na zastavenie podľa písmen a), b), c
 
 Príklad: Ak sa na pojednávaní ukáže, že svedkovia nedokážu potvrdiť, že obvinený bol páchateľom urážky, správny orgán konanie zastaví podľa písmena c); navrhovateľ sa môže proti tomu odvolať.
 
+**Dva rôzne dôvody zastavenia v tej istej veci.** V bodoch 25 a 26 súd odlíšil pôvodné právoplatné zastavenie podľa odseku 1 písm. c), ktoré považoval za prekážku trestného stíhania, od následného zastavenia podľa písm. l). Po vyhovení protestu prokurátora a zrušení skoršieho rozhodnutia bolo dôvodom nového zastavenia postúpenie veci polícii po začatí konania.
+
+*NS SR, rozsudok zo dňa 28. 3. 2018, [5Sžo/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=138716), ECLI:SK:NSSR:2018:9013010007.1.*
+
 ### § 77 — Výrok rozhodnutia
 
 **Znenie predpisu:**
@@ -760,6 +772,10 @@ Výnimka sa viaže na zistenie nových podstatných skutkových okolností. Mus�
 Zákaz sa vzťahuje na odvolacie konanie; obdobnú ochranu po podaní odporu proti rozkazu obsahuje § 87 ods. 4 tretia veta. Keďže odvolanie v plnom rozsahu môže podať len obvinený (§ 81 ods. 1), odvolací orgán by sankciu nemohol sprísniť ani na základe odvolania iného účastníka, ktorého odvolanie je obmedzené na iné časti rozhodnutia.
 
 Príklad: Ak obvinený napadne pokutu 200 eur ako neprimeranú a odvolací orgán dospeje k záveru, že správne by bola pokuta 300 eur, nemôže ju zvýšiť, ak nevyšli najavo nové podstatné skutkové okolnosti.
+
+**Zákaz zmeny sankcie k horšiemu.** Kasačný súd v bode 38 posudzoval postup odvolacieho orgánu podľa § 82. Bez nových podstatných skutkových okolností nemožno uloženú sankciu zmeniť v neprospech obvineného. Zo správnych rozhodnutí a predchádzajúceho postupu súd vyvodil, že orgány zákaz dodržali. Zároveň vylúčil uplatnenie zásady beneficium cohaesionis v konaní s jediným účastníkom.
+
+*NS SR, rozsudok zo dňa 11. 6. 2019, [6Asan/17/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=130703), ECLI:SK:NSSR:2019:8016200834.1.*
 
 #### Blokové konanie
 
